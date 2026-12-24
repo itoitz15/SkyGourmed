@@ -4,7 +4,7 @@
   <h3>Restaurant Operations · Kitchen Workflow · Inventory</h3>
   <p><strong>Connecting the restaurant floor, kitchen, purchases, and stock.</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/Status-Active%20development-9bdc78?style=for-the-badge&labelColor=30231d" alt="Active development" />
+    <img src="https://img.shields.io/badge/Status-Developed-9bdc78?style=for-the-badge&labelColor=30231d" alt="Active development" />
     <img src="https://img.shields.io/badge/Platform-Desktop%20first-9b6b43?style=for-the-badge" alt="Desktop first" />
     <img src="https://img.shields.io/badge/Language-Flutter%20%2F%20Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter and Dart" />
   </p>
@@ -43,7 +43,7 @@ SkyGourmed is evolving toward a connected restaurant workspace where the menu, r
 
 ## Project status
 
-**Active development.** This repository is a public product overview. It does not distribute the application source code, restaurant or customer records, local databases, credentials, backups, or build artifacts.
+**Developed.** This repository is a public product overview. It does not distribute the application source code, restaurant or customer records, local databases, credentials, backups, or build artifacts.
 
 Public implementation details and demonstrations will be added after review and approval. No production or downloadable release is claimed here.
 
